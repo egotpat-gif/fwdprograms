@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Login Page</title>
+</head>
+<body>
+
+    <h2>Login</h2>
+
+    <!-- The form element sends data to a server-side script -->
+    <form action="action_page.php" method="POST">
+        <div>
+            <!-- Label for accessibility and user guidance -->
+            <label for="username">Username:</label>
+            <!-- Input field for the username -->
+            <input type="text" id="username" name="username" required>
+        </div>
+        <br>
+        <div>
+            <label for="password">Password:</label>
+            <!-- Input field for the password, type="password" hides the input -->
+            <input type="password" id="password" name="password" required>
+        </div>
+        <br>
+        <!-- The button to submit the form -->
+        <button type="submit">Login</button>
+    </form>
+
+</body>
+</html>

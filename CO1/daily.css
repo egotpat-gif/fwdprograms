@@ -1,0 +1,18 @@
+body {
+    background-color: lavenderblush;
+}
+.main {
+    text-align: center;
+}
+h1 {
+    color: thistle;
+}
+.daily {
+    color: palevioletred;
+    font-size: 50px;
+    font-weight: bold;
+}
+#routine {
+    font-style: bold;
+    font-size: 20px;
+}
